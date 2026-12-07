@@ -6,6 +6,18 @@ Los cambios relevantes de cada versión. El formato sigue
 
 ## [Sin publicar]
 
+### Cambiado
+
+- discord.js 14.28.1, dotenv 18.0.10 y TypeScript 6.0.3 (fijado en `~6.0.3` porque
+  typescript-eslint aún no soporta la 6.1), además de parches de ESLint, Prettier, tsx,
+  typescript-eslint y `@types/node`.
+
+### Seguridad
+
+- undici 6.29.2 y ws 8.23.1, dependencias de discord.js y `@discordjs/voice`, corrigen fallas de
+  denegación de servicio en el cliente HTTP y WebSocket. Las vulnerabilidades de desarrollo
+  (cross-spawn y minimatch, vía ESLint) también quedan corregidas.
+
 ## [0.2.0] - 2026-10-31
 
 ### Agregado
